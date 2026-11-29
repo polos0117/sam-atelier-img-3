@@ -1,0 +1,134 @@
+{
+ "atelier": "samguk",
+ "card": "하후은",
+ "faction": "wei",
+ "slot": "casual6",
+ "treeV": 2,
+ "world": "fantasy",
+ "style": "kr_drawn_rim_dewy",
+ "styleVersion": "v1",
+ "ref": "하후은_fantasy_kr_drawn_rim_dewy_f.webp",
+ "scene": {
+  "treeV": 2,
+  "era": "now",
+  "place": "plane_stairs",
+  "ofam": "drape",
+  "item": "arabian_nights",
+  "posture": "lean_rail",
+  "support": "none",
+  "frame": "waist_up",
+  "body": "front_3q",
+  "head": "tilt",
+  "camera": "high",
+  "right": "rail",
+  "left": "natural",
+  "use": "",
+  "legs": "",
+  "gaze": "camera",
+  "time": "neon",
+  "ofree": true,
+  "ofreeFamily": "lingerie",
+  "ofreeSitu": "free",
+  "ofreeRecent": "the splash pool at the foot of tall twisting water slides — standing; a castle kitchen with a great hearth — standing; a stage under a painted night sky of crystal stars — perched on a ledge or edge; a hanfu photo studio with costume racks — standing; an empty self-service frozen-dessert parlour alcove with rounded stone-coloured stools and a broad window — she studies an extravagantly tall soft-serve cone as it begins to lean; an empty indoor circular swimming-current pool with broad skylights admitting soft overcast daylight — after a playful swim she lifts off a wide foam buoyancy belt; a calligraphy classroom with low wooden desks — standing; a monastery library of tall wooden shelves — holds her keepsake at chest height; a rooftop pool party at golden hour — kneeling upright on a soft surface; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — sitting on the ground; a stage under a painted night sky of crystal stars — lying on her left side; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an open driving range — standing and leaning her upper body forward toward the camera from the hips",
+  "expr": "soft_smile",
+  "preset": "rail_high",
+  "prop": "",
+  "axes": {
+   "overall_intensity": "strong",
+   "skin_exposure": "bold"
+  },
+  "aspect": "2:3",
+  "unlocked": []
+ },
+ "file": "하후은_fantasy_kr_drawn_rim_dewy_f_casual6.webp",
+ "prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Xiahou En of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — swaggering pride, a bodyguard's lacquered armor, an empty long scabbard on her back — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep navy blue, black lacquer, cold steel silver, ivory white). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the splash pool at the foot of tall twisting water slides — standing; a castle kitchen with a great hearth — standing; a stage under a painted night sky of crystal stars — perched on a ledge or edge; a hanfu photo studio with costume racks — standing; an empty self-service frozen-dessert parlour alcove with rounded stone-coloured stools and a broad window — she studies an extravagantly tall soft-serve cone as it begins to lean; an empty indoor circular swimming-current pool with broad skylights admitting soft overcast daylight — after a playful swim she lifts off a wide foam buoyancy belt; a calligraphy classroom with low wooden desks — standing; a monastery library of tall wooden shelves — holds her keepsake at chest height; a rooftop pool party at golden hour — kneeling upright on a soft surface; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — sitting on the ground; a stage under a painted night sky of crystal stars — lying on her left side; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an open driving range — standing and leaning her upper body forward toward the camera from the hips.\nPlace: a private seaside hotel balcony beside an unoccupied breakfast table\nActivity: a sudden sea breeze catches the linen napkin she is unfolding for breakfast and she pins its corner before it flies away\nPose: standing facing the viewer beside the table; her right arm extends down in front of her pressing one napkin corner to the tabletop and her left forearm holds the other corner at waist height\nFraming: front three-quarter full-body portrait with her face turned naturally with her torso and both hands visible\nOutfit family (required): lingerie-inspired — any lingerie-inspired outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): night under neon and signage light, coloured reflections — set your scene at this time.\nOutfit: an opaque deep-teal longline lace bralette and matching high-waisted tap shorts, with a light silk breakfast robe draped from her elbows; the same gust opens the loose robe and lifts one silk tail, exposing only the fully opaque lingerie beneath, with all intimate areas covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: slender-limbed yet full-busted with rounded hips and a narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-11-29",
+ "record": "records/하후은/fantasy-casual6.kr_drawn_rim_dewy-ui.json",
+ "storage": {
+  "card": "하후은",
+  "out": "casual",
+  "world": "fantasy",
+  "style": "kr_drawn_rim_dewy",
+  "notes": {},
+  "looks": {},
+  "shots": {},
+  "walked": {},
+  "casualN": 6,
+  "scenes": {
+   "하후은": {
+    "era": "now",
+    "place": "plane_stairs",
+    "ofam": "drape",
+    "treeV": 2,
+    "prop": "",
+    "preset": "rail_high",
+    "use": "",
+    "posture": "lean_rail",
+    "support": "none",
+    "frame": "waist_up",
+    "body": "front_3q",
+    "head": "tilt",
+    "camera": "high",
+    "right": "rail",
+    "left": "natural",
+    "legs": "",
+    "gaze": "camera",
+    "item": "arabian_nights",
+    "expr": "soft_smile",
+    "axes": {
+     "overall_intensity": "strong",
+     "skin_exposure": "bold"
+    },
+    "aspect": "2:3",
+    "unlocked": [],
+    "ofree": true,
+    "time": "neon",
+    "ofreeFamily": "lingerie",
+    "ofreeSitu": "free",
+    "ofreeRecent": "the splash pool at the foot of tall twisting water slides — standing; a castle kitchen with a great hearth — standing; a stage under a painted night sky of crystal stars — perched on a ledge or edge; a hanfu photo studio with costume racks — standing; an empty self-service frozen-dessert parlour alcove with rounded stone-coloured stools and a broad window — she studies an extravagantly tall soft-serve cone as it begins to lean; an empty indoor circular swimming-current pool with broad skylights admitting soft overcast daylight — after a playful swim she lifts off a wide foam buoyancy belt; a calligraphy classroom with low wooden desks — standing; a monastery library of tall wooden shelves — holds her keepsake at chest height; a rooftop pool party at golden hour — kneeling upright on a soft surface; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — sitting on the ground; a stage under a painted night sky of crystal stars — lying on her left side; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an open driving range — standing and leaning her upper body forward toward the camera from the hips"
+   }
+  }
+ },
+ "generation": {
+  "free_design": "Place: a private seaside hotel balcony beside an unoccupied breakfast table\nActivity: a sudden sea breeze catches the linen napkin she is unfolding for breakfast and she pins its corner before it flies away\nPose: standing facing the viewer beside the table; her right arm extends down in front of her pressing one napkin corner to the tabletop and her left forearm holds the other corner at waist height\nFraming: front three-quarter full-body portrait with her face turned naturally with her torso and both hands visible\nOutfit: an opaque deep-teal longline lace bralette and matching high-waisted tap shorts, with a light silk breakfast robe draped from her elbows; the same gust opens the loose robe and lifts one silk tail, exposing only the fully opaque lingerie beneath, with all intimate areas covered",
+  "prompt_adjustments": [
+   "지정된 FREE DESIGN 다섯 줄 채움",
+   "사용자 선택 판타지 GPT 설계 2의 BUILD를 FIGURE에 반영"
+  ],
+  "tool": "image_gen",
+  "endpoint": "images/edits",
+  "ref_sha256": "9b454ebf7bb7f02b15d77d087d0c740bcc72d25b1894c9d997ea6a713724a855",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "407785e2b00cbb83d8e6b5a2343820e2f43657af0ac67adc93bdcbd61e261643",
+  "prompt_sha256": "f6b5588627561ef27adadb39c9488ef8ff4db4a6c5ffff6ebc205308f2d0e213",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90,
+   "method": 6
+  },
+  "free_prompt": "INPUT: the attached image is the approved character — her Medieval fantasy card; keep her. Do not reuse earlier conversation images.\n\nCHARACTER: the same woman as the attached image — the female personification of Xiahou En of the Three Kingdoms, seen in her everyday life. Keep her face, eye and hair colors, haircut, skin tone and body proportions; expression and hair motion may change, and her hair may be worn differently only as SCENE's Hair line says. Her medieval-fantasy identity shows ONLY as a small accessory, an object around her, or the object PROP says she holds — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume.\n\nDESIGN (accessory hints only): her legend — swaggering pride, a bodyguard's lacquered armor, an empty long scabbard on her back — may inform at most one small accessory, a hair ornament or an object beside her, in its palette (deep navy blue, black lacquer, cold steel silver, ivory white). The clothes keep the chosen outfit's own colours; her skin, hair and eyes stay as in the attached image.\n\nOBJECTS: any identity accessory or object, including the one PROP names, takes a present-day form that fits this place — a charm, a hairpin, a phone strap, a modern cup or bottle; no Chinese antique objects such as jade carvings, porcelain wine cups, bronze vessels or paper lanterns.\n\nSTYLE: Korean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\n\nSKIN FINISH: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\nAGE: the same adult woman as in the attached image — keep her own face shape, cheekbones, eye proportions and skin tone exactly; minimal facial lines (no nasolabial folds, crow's feet, under-eye bags or cheek creases). Keep her face soft, feminine and attractive in every framing — never elongated, gaunt, mannish or heavy-jawed, even in close-ups, profiles or low angles.\n\nOUTPUT: one standalone off-duty scene of her in the outfit chosen in SCENE; her legend shows only through accessories and objects around her — never in the outfit's colours, patterns or cut, never as armor, regalia or a costume. Everything else follows SCENE (chosen).\n\nFRAME: a vertical 2:3 (1024×1536) image. Compose the image for this frame; COMPOSITION in SCENE sets how much of her shows.\n\nSCENE (chosen):\nFREE DESIGN: design the place, activity, pose, framing and outfit yourself. Start from who she is — her legend, traits and personality — and show an everyday moment that is unexpected yet feels natural for her. Make it fresh through the situation and what she is doing, not through more decoration. Avoid scenes like the recent ones listed below. Keep her face, the art style and the body and anatomy rules exactly as stated. Before drawing, write your design into the lines below, then draw it. In your pose, give each hand one job only and say plainly where each arm goes; avoid poses where it is unclear which shoulder an arm comes from — an arm behind her back, behind her head or pinned under her body — and never state where a foot sits under water. Do not make it another small repair, adjusting, measuring or sorting task at a workbench, repair stall, equipment room or locker room — those scenes are already in our own list; choose another kind of everyday moment (rest, play, a meal, travel, weather, getting ready, simply being in the place).\nRecent scenes to avoid: the splash pool at the foot of tall twisting water slides — standing; a castle kitchen with a great hearth — standing; a stage under a painted night sky of crystal stars — perched on a ledge or edge; a hanfu photo studio with costume racks — standing; an empty self-service frozen-dessert parlour alcove with rounded stone-coloured stools and a broad window — she studies an extravagantly tall soft-serve cone as it begins to lean; an empty indoor circular swimming-current pool with broad skylights admitting soft overcast daylight — after a playful swim she lifts off a wide foam buoyancy belt; a calligraphy classroom with low wooden desks — standing; a monastery library of tall wooden shelves — holds her keepsake at chest height; a rooftop pool party at golden hour — kneeling upright on a soft surface; a moonlit forest glade carpeted with softly glowing mushrooms and flowers — sitting on the ground; a stage under a painted night sky of crystal stars — lying on her left side; a riverside pavilion tower over the Yangtze — holds her keepsake up beside her face; an open driving range — standing and leaning her upper body forward toward the camera from the hips.\nPlace: a private seaside hotel balcony beside an unoccupied breakfast table\nActivity: a sudden sea breeze catches the linen napkin she is unfolding for breakfast and she pins its corner before it flies away\nPose: standing facing the viewer beside the table; her right arm extends down in front of her pressing one napkin corner to the tabletop and her left forearm holds the other corner at waist height\nFraming: front three-quarter full-body portrait with her face turned naturally with her torso and both hands visible\nOutfit family (required): lingerie-inspired — any lingerie-inspired outfit; you may pick one from our outfit catalog (outfit-catalog.md in this pack) or design your own, but prefer one that is not in it.\nSituation (required): a situational exposure moment of your own design that fits the scene — prefer one that is not among ours: clothes soaked by rain or a splash, clothes caught by a strong gust of wind, a top worn half undone, a strap slipped off the shoulder, a hem knotted up under the bust, an outer layer tied around the waist, a sheen of sweat from heat, a backlit silhouette through thin fabric, a skirt slit fallen open, sleeves pushed up with one more button undone, a tie or scarf pulled loose.\nTime of day (fixed): night under neon and signage light, coloured reflections — set your scene at this time.\nOutfit: an opaque deep-teal longline lace bralette and matching high-waisted tap shorts, with a light silk breakfast robe draped from her elbows; the same gust opens the loose robe and lifts one silk tail, exposing only the fully opaque lingerie beneath, with all intimate areas covered\noverall_intensity: strong — maximal styling presence within the scene; retain chosen exposure and anatomy\nskin_exposure: bold — the chosen outfit worn in its most revealing version — a deep neckline with natural cleavage, bare shoulders, a cropped or open-back cut, a short hem or high slit showing the thighs, as far as the outfit allows, skin clearly showing; intimate areas covered\n\nWARDROBE: change her clothes completely. From the attached image take only her face, hair and body — not its garment, armor, regalia, ornaments, mecha plates or background. Dress her exactly as SCENE describes; that outfit must read at first glance, keeping its own recognisable colours and parts. Do not carry the attached image's palette, patterns or trim into the outfit; her medieval-fantasy identity belongs in accessories and props, never in the clothes — never restyle the chosen outfit into her faction's palette, armor, robes or regalia.\n\nANGLE: the attached image fixes who she is, not how she is posed or shot. Do not copy its head angle, head tilt, gaze direction, face size in frame, camera height or crop — turn her head, set her gaze and place the camera exactly as SCENE describes, and let her face read naturally from that new angle (profile, three-quarter, looking down or away), with her features staying the same. No default card pose, no default front-facing portrait.\n\nONE MAIN FIGURE: she is the only character in focus. Where the place is busy, a few background people may share the scene — same ground, light and style, sized for their distance, busy with their own activity, never facing the camera or posing beside her; quiet or private places stay empty. No logo, no watermark, no speech bubble, no frame border. No readable text or numbers. Any animal or creature that belongs to the place stays separate from her at its own natural scale — never touching, held by or merged with her body.\n\nANATOMY: natural adult proportions, about 7.5 heads tall — height from the legs, never a smaller head or a longer neck. The neck is a natural length and the head sits close to the shoulders. No body-part enlargement, no extra limbs.\n\nFIGURE: slender-limbed yet full-busted with rounded hips and a narrow waist — keep this exact build from the attached image, neither slimmer nor fuller.\n\nBODY: a normal human body — one head, two arms and two legs, each joined at its natural joint; elbows, knees and wrists bend the human way. Hands and feet may be partly hidden by the pose, what she holds or the frame. Right and left mean her own right and left, not the viewer's.\n\nHANDS: natural human hands, no extra or duplicated limbs; each visible hand joins through its wrist and forearm to the matching shoulder. A hand may stay outside the crop, and fingers may be partly hidden by a grip.\n\nAVOID: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin."
+ },
+ "execution": "sam-xiahouen-20261129",
+ "imported": "2026-11-29",
+ "qa": {
+  "reviewer": "Codex",
+  "image_sha256": "407785e2b00cbb83d8e6b5a2343820e2f43657af0ac67adc93bdcbd61e261643",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "바닷가 발코니에서 냅킨을 붙든 두 손과 불투명 이너 확인",
+   "로브의 넓은 꼬리가 냅킨과 시각적으로 이어져 보임"
+  ],
+  "cause": "지시된 구도·의상·동작과 생성 결과의 차이. 원본 보존, 재생성하지 않음."
+ },
+ "acceptance": "user_approval_2026-11-29: 1,4,2 선택 후 생성·커밋·main 일반 반영 승인",
+ "review": {
+  "reviewed": false,
+  "by": "user",
+  "result": "pending"
+ }
+}
