@@ -1,0 +1,116 @@
+{
+ "atelier": "samguk",
+ "card": "장훈",
+ "faction": "qun",
+ "role": "general",
+ "world": "samguk",
+ "style": "kr_drawn_rim_dewy",
+ "styleVersion": "v1",
+ "notes": {},
+ "look": {
+  "params": {},
+  "faceDesignOn": true,
+  "silhouetteOn": true,
+  "exposure": "bold"
+ },
+ "design": {
+  "face": {
+   "eye_color": "steel_blue",
+   "impression": "stoic",
+   "expr": "focused",
+   "skin_tone": "golden_tan",
+   "age": "early_20s",
+   "eye_size": "large",
+   "eye_tilt": "down",
+   "mark": "smoky",
+   "brows": "straight_thick",
+   "nose": "upturned",
+   "lips": "heart_full",
+   "face_shape": "diamond",
+   "eyes": "round_large"
+  },
+  "silhouette": {
+   "body": "curvy_athletic",
+   "hair_color": "ocean_blue",
+   "hair": "flipped_shoulder",
+   "bangs": "curtain"
+  }
+ },
+ "shot": {
+  "scene": "",
+  "time": "",
+  "pose": "",
+  "expr": "",
+  "frame": ""
+ },
+ "file": "장훈_samguk_kr_drawn_rim_dewy_f.webp",
+ "prompt": "A full-body character image, vertical 2:3 (1024×1536): Zhang Xun of the Romance of the Three Kingdoms, reimagined as an adult woman — the general who held Yuan Shu's army in Shouchun.\n\n1. STYLE\nKorean MMORPG character artwork. A recognisably drawn face with gently simplified anatomical structure. 2D painting with visible brushwork: layered strokes of colour, soft broken edges, thin coloured linework and a few crisp accents on the face and costume.\nHer face is small and soft: a short midface, a softly rounded jaw and a small chin, about 1.3 times as long as it is wide, with her eyes open at their natural size. Bangs, side locks and headpieces frame the face without lengthening it.\nSkin finish: dewy, glass-like highlights on the skin of her shoulders, arms, collarbones and legs — a soft, luminous wet-look sheen that follows the body's forms; her face keeps a soft, natural finish.\n\n2. CHARACTER\nAge: about twenty — a youthful face.\nFace — her own, recognisably this character, a woman's face with no beard or facial hair: a stoic, unreadable reserve; light warm-beige skin with a golden undertone; diamond-shaped face with softly defined cheekbones and a tapered chin; eyes on the larger side of natural — rounder almond eyes of natural size, outer eye corners drooping downward; straight brows of natural fullness; a nose with a slightly upturned tip; softly full, heart-shaped lips of natural size; steel-blue eyes; smoky dark eye makeup.\nBody and hair: toned athletic-curvy, full-busted with rounded hips build; shoulder-length hair with outward-flipped ends with curtain bangs; ocean-blue hair.\nExpression: attentive, steady eyes, mouth closed, subtle and relaxed.\nLegend, carried in her design and bearing: steady command, gold-trimmed armor.\nAnatomy: one head, two arms and two legs, each joined at its natural joint; natural hands with five fingers.\n\n3. COSTUME AND EQUIPMENT — THREE KINGDOMS\nCostume: Three Kingdoms war general's armor — lamellar scale armor laced over a silk battle robe, beast-head shoulder guards, a plumed helmet or a war headband, a long war cape, her weapon at hand. Late-Han Chinese dress — cross-collared silk robes with wide sleeves and a broad sash, lamellar or scale armor laced with cords where armor is worn, bronze, jade and lacquer ornament, Han court hair ornaments; silk, lacquered leather, bronze and iron.\nSilhouette: a dark close-fitting light outfit with minimal ornament and wrapped arms and legs — a sleek silhouette, face uncovered. This silhouette sets the overall shape of the costume above — keep its materials, ornaments and rank in this shape; the details are free.\nColours: imperial yellow, royal purple, jade green and gold.\nSignature item: a spear. She holds it at full scale: one whole object, drawn once, held in front of or beside her body; a long weapon keeps one straight, unbroken shaft with a single head or blade.\nExposure (bold): her robes open to show skin — the cross collar opened into a deep neckline with natural cleavage, bare upper arms above detached wide sleeves (and bare shoulders where no shoulder guard sits), the skirt panels cut with a high side slit at full length — it shows the side line of one leg as she stands, no leg pushed out or knee bent for it; any armor pieces stay on and symmetrical. Intimate areas covered; keep the costume material and palette.\n\n4. SCENE\nWorld: the chaos of the late Eastern Han, around 184–200 AD: burning Luoyang, the Hulao Pass, Yellow Turban fields, warlord camps of rival banners, frontier steppe and the southern jungles of the Nanman.\nPose: standing confidently, her body turned slightly while her face looks toward the viewer.\nLight: a soft key light with a strong rim light tracing her hair, shoulders and armour; bright, crisp specular highlights on metal and jewellery, and a clean, warm-neutral sheen on her skin.\nComposition: her whole figure from the top of her head or headpiece to both feet inside the frame with clear margins, about four-fifths of the image height; camera at chest height with natural portrait perspective.\n\n5. CONSTRAINTS\nOne figure only — no second character, horse or other creature. No readable text or numbers, except that a banner, seal or emblem may carry the single character 雄 or 張. No logo, watermark, speech bubble or frame border. Three Kingdoms-era Chinese dress, architecture and materials only.\nAvoid: a blue or bruise-like tint on the skin around the eyes, glossy or shiny highlights on the face, sweaty, oily or plastic-looking skin.",
+ "date": "2026-11-29",
+ "record": "records/장훈/samguk.kr_drawn_rim_dewy-ui.json",
+ "storage": {
+  "card": "장훈",
+  "out": "world",
+  "world": "samguk",
+  "style": "kr_drawn_rim_dewy",
+  "notes": {
+   "장훈|samguk": {}
+  },
+  "looks": {
+   "장훈|samguk": {
+    "params": {},
+    "faceDesignOn": true,
+    "silhouetteOn": true,
+    "exposure": "bold"
+   }
+  },
+  "shots": {
+   "장훈|samguk": {
+    "scene": "",
+    "time": "",
+    "pose": "",
+    "expr": "",
+    "frame": ""
+   }
+  },
+  "walked": {},
+  "casualN": 1,
+  "scenes": {}
+ },
+ "generation": {
+  "tool": "image_gen",
+  "endpoint": "images/generations",
+  "size": [
+   1024,
+   1536
+  ],
+  "png_sha256": "36ab4d7505a839f2d936433559a1104c15955e3a99ecdea1a67fb3c6fd126bc4",
+  "prompt_sha256": "82cb375a31f273277b8cfdebea46f2faa3868f0e4d56568eb4a29cd41114b7e2",
+  "prompt_form": "en-prompt",
+  "webp": {
+   "quality": 90
+  },
+  "design": "ours",
+  "candidate": 1,
+  "retries": []
+ },
+ "execution": "sam-zhangxun-9c8c",
+ "qa": {
+  "reviewer": "gpt-session",
+  "passed": false,
+  "anatomy": "ok",
+  "exposure": "match",
+  "observations": [
+   "Adult woman alone, full figure, both feet inside frame.",
+   "One continuous spear and two arms/two legs visible; no obvious extra digits.",
+   "Armor is heavier than the requested close-fitting light silhouette; preserved."
+  ]
+ },
+ "selection_status": "selected",
+ "review": {
+  "reviewed": true,
+  "by": "user",
+  "result": "selected"
+ },
+ "acceptance": "User selected 1,4,4 and authorized main publication",
+ "imported": "2026-11-29"
+}
