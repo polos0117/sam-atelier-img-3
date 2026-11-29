@@ -1,0 +1,16 @@
+{
+ "card": "제갈첨",
+ "execution": "sam-zhugezhan-846bf0",
+ "selection": {
+  "samguk": 4,
+  "fantasy": 2,
+  "mecha": 1
+ },
+ "images": 27,
+ "image_commit": "e20c27f5576275978fe70cb22f5f08ede55377e8",
+ "thumbnail_workflow_run": 46224552091,
+ "thumbnail_workflow_result": "success",
+ "generated_once": true,
+ "registration": "automatic",
+ "note": "Delivery record also refreshes Pages after automated thumbnail commit."
+}
